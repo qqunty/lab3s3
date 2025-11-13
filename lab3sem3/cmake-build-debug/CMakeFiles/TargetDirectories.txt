@@ -1,0 +1,3 @@
+C:/Users/Huawei/Desktop/lab3/cmake-build-debug/CMakeFiles/sem3_lab3_master.dir
+C:/Users/Huawei/Desktop/lab3/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Huawei/Desktop/lab3/cmake-build-debug/CMakeFiles/rebuild_cache.dir
